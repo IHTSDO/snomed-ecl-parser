@@ -1,6 +1,14 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 5.1.0 Release - ECL version 2.2 (Nov 2026)
+Release for ECL version 2.2, including description id filter changes.
+
+
+## 5.0.0 Release (Oct 2026)
+ANTLR4 upgrade to 4.13.2 and compilation fixes.
+
+
 ## 3.2.0 Release - ECL version 2.1
 Release for ECL version 2.1.
 
